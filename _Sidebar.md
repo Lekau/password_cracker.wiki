@@ -1,2 +1,2 @@
 # **This first thing**
-[home]()
+[home](https://github.com/Lekau/password_cracker/wiki)
